@@ -1,0 +1,502 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    overflow-y: scroll;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #fdf2f2;
+    text-decoration: none;
+    color: #5c4a3d;
+}
+
+
+header {
+    background-color: #ebbfbf;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.header-icon-box {
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.header-icon-box img {
+    height: 100%;
+    width: auto;
+    display: block;
+}
+
+.header-subtitle {
+    color: rgba(145, 25, 25, 0.654);
+    margin-bottom: 10px;
+}
+
+.header-title {
+    color: rgba(59, 40, 40, 0.654);
+    font-family: 'Times New Roman', serif;
+    margin: 0;
+}
+
+.menu-bar {
+    background-color: #b98080;
+    text-align: center;
+}
+
+.menu-bar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.menu-bar ul li {
+    width: 150px;
+    margin: 15px;
+    padding: 15px;
+}
+
+.menu-bar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.menu-bar ul img {
+    width: 40px;
+    height: 40px;
+    margin: 0 15px;
+}
+
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.lazybone-header {
+    font-family: 'Times New Roman', serif;
+    color: rgba(59, 40, 40, 0.452);
+    text-align: center;
+    margin: 20px 0;
+}
+
+.welcome-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.welcome-section h1 {
+    color: #80684d;
+    margin: 30px 0;
+}
+
+.hero-image-link {
+    display: block;
+    margin: 0 auto;
+    max-width: 850px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.intro-text {
+    color: #80684d;
+    line-height: 1.8;
+    padding: 20px;
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.highlight-title {
+    background-color: #EDDEDE;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+
+.food-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.food-item {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.food-item img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 0 30px;
+    color: #80684d;
+}
+
+.food-info h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.food-info p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+button {
+    font-family: Georgia, serif;
+    background-color: #b57777;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 0 5px palevioletred;
+    padding: 12px 25px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.btn-link {
+    text-decoration: none;
+}
+
+
+footer {
+    background-color: #ebbfbf;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: #5c4a3d;
+}
+
+
+.tarifler_page {
+    text-align: center;
+    color: #80684d;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.tarif_kategoriler {
+    background-color: #bba0a0;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 15px;
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+.tarif_kategoriler h1 {
+    color: rgba(156, 66, 81, 0.747);
+    margin-bottom: 20px;
+}
+
+.tarif_kategoriler ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarif_kategoriler ul li {
+    background-color: #b57777;
+    border-radius: 8px;
+    padding: 15px 30px;
+}
+
+.tarif_kategoriler a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+
+.hakkımızda {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 15px;
+}
+
+.hakkımızda h1 {
+    color: #80684d;
+    margin-bottom: 10px;
+}
+
+.hakkımızda h2 {
+    color: #80684d;
+    line-height: 1.8;
+    font-weight: normal;
+    margin-top: 20px;
+}
+
+.hakkımızda img {
+    width: 200px;
+    margin-top: 20px;
+    display: block;
+}
+
+.iletişim {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    color: #80684d;
+}
+
+.iletişim h1 {
+    margin-bottom: 10px;
+}
+
+.iletişim h2 {
+    margin: 10px 0;
+    font-weight: normal;
+}
+
+
+.tatli-vitrini {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 10px auto 40px;
+}
+
+.tarif-karti {
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.tatli-resmi {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarif-icerik {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.tarif-icerik h3 {
+    color: #5c4a3d;
+    margin-bottom: 10px;
+}
+
+.tarif-icerik p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.tarife-git {
+    width: 100%;
+    margin-top: 0;
+}
+
+
+.yemek-paneli {
+    display: flex;
+    background-color: #fdf2f2;
+    border-radius: 20px;
+    overflow: hidden;
+    max-width: 1000px;
+    margin: 40px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.yemek-gorsel {
+    flex: 1;
+}
+
+.yemek-gorsel img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.yemek-detay {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tarif-metni {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #80684d;
+}
+
+.geri-donus-buton {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.category-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px auto 5px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.category-btn {
+    background-color: #ebbfbf;
+    color: #5c4a3d;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border: 2px solid transparent;
+}
+
+.category-btn.active {
+    border-color: #b57777;
+    background-color: #fdf2f2;
+}
+
+/* --- Mobil Uyumluluk --- */
+@media (max-width: 768px) {
+
+    /* Üst Kısım ve Menü */
+    .header-icon-box {
+        height: 120px;
+    }
+
+    header img {
+        max-height: 120px !important;
+        width: auto;
+    }
+
+    .menu-bar ul {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    .menu-bar ul li {
+        width: 90%;
+        margin: 5px auto;
+        padding: 10px;
+        border-radius: 8px;
+        background-color: rgba(255, 255, 255, 0.1);
+        /* Mobilde hafif bir ayırıcı görünüm */
+    }
+
+    .menu-bar ul img {
+        display: none;
+        /* Daha temiz bir görünüm için mobilde ışıltıları gizle */
+    }
+
+    /* Ana Sayfadaki Yemek Listesi */
+    .food-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .food-item img {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .food-info {
+        padding: 0;
+    }
+
+    /* Tarifler Sayfası (Tatlı Vitrini) */
+    .tatli-vitrini {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    /* Tekil Tarif Sayfası (Yemek Paneli) */
+    .yemek-paneli {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .yemek-gorsel img {
+        height: 250px;
+    }
+
+    .yemek-detay {
+        padding: 20px;
+        text-align: center;
+    }
+
+    /* Hakkımızda ve İletişim */
+    .hakkımızda,
+    .iletişim {
+        margin: 20px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hakkımızda img {
+        margin: 20px auto;
+    }
+
+    /* Giriş Metni */
+    .intro-text {
+        padding: 10px;
+    }
+
+    .tarifler_page {
+        margin: 20px auto;
+    }
+}

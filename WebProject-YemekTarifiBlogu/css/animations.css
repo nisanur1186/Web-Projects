@@ -1,0 +1,40 @@
+.menu-bar ul li a {
+    transition: color 0.3s ease;
+}
+
+.menu-bar ul li a:hover {
+    color: #ffe6e6;
+}
+
+.hero-image {
+    transition: transform 0.3s ease;
+}
+
+.food-item {
+    transition: transform 0.3s ease;
+}
+
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    box-shadow: 0 0 10px palevioletred, 0 0 20px palevioletred;
+}
+
+.tarif_kategoriler ul li {
+    transition: transform 0.3s ease;
+}
+
+.tarif-karti {
+    transition: transform 0.3s ease;
+}
+
+.category-btn {
+    transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+    background-color: #b57777;
+    color: white;
+}
